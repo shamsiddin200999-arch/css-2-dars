@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ font-family: sans-serif     ;
+}
+
+/* 1 . COMBINATORS */
+
+/* 1 - descantent (space/boshliq).card ichidagi Barcha p larga tasir qiladi */
+
+.card1 p {
+ color: red;
+}
+
+/* 2 - Child (> tagname) .card ning faqat togridan togri p bolasi */
+
+.card2 > p {
+    color: dodgerblue;
+}
+
+/* 3 -  Adjecent sibling (+) */
+
+/* .card3text tagi dan keyin kelgan + BITTA ta p ga */
+
+.text + p {
+color: red;
+}
+
+ 
+ /*4 - general sinling (~)  */
+ /* .card4text tagi dan keyn kelgan +
+ BARCHA p ga
+ */
+
+ .bro ~ p{
+    color: orange;
+ }
+
+ .cards{
+    display: flex;
+    justify-content: space-evenly;
+ }
+
+/* =====================================
+   3. SPECIFICITY (qaysi kuchli?)
+   Priority:
+   !important > inline > id > class > element
+   ================================= */
+/* 1 - (*) (0,0,0) */
+
+/* 2 - Elemenet Selector (0,0,1) */
+h6 {
+ color: blueviolet;
+}
+
+/* 3 - Class selector(0,1,0) */
+.cssText {
+ color: aqua;
+}
+
+/* 4 - Id selector(1,0,0) */
+#cssText {
+ color: brown;
+}
+
+/* 5 - !important(unlimited) */
+.cssText {
+ color: dodgerblue !important;
+}
